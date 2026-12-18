@@ -204,3 +204,7 @@
   vars:
     bird_binds_to_service: "rsyslog.service"
     bird_dummy_interface: "dummy*"
+
+- name: Enable unattended security updates
+  ansible.builtin.import_role:
+    name: nycmesh.common.unattended_upgrades

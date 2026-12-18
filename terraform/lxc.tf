@@ -10,6 +10,10 @@ resource "proxmox_lxc" "monitoring_host" {
   start        = true
   onboot       = true
 
+  features {
+    nesting = true
+  }
+
   ssh_public_keys = file("${path.root}/logssh.pub")
 
   rootfs {
